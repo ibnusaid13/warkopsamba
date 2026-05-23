@@ -1,0 +1,26 @@
+/* Import Google Fonts Anda tetap dipertahankan */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Nunito:wght@400;500;600;700&display=swap');
+
+/* Mesin Tailwind Versi 4 */
+@import "tailwindcss";
+
+/* Perintah krusial: Memaksa Tailwind membaca file konfigurasi Anda */
+@config "../../tailwind.config.js";
+
+@layer base {
+  body {
+    @apply font-body bg-samba-warm text-samba-dark;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-samba-brown text-white px-6 py-2 rounded-full font-semibold hover:bg-samba-coffee transition-colors duration-200;
+  }
+  .btn-secondary {
+    @apply bg-samba-yellow text-samba-dark px-6 py-2 rounded-full font-semibold hover:opacity-90 transition-opacity duration-200;
+  }
+  .card-hover {
+    @apply transition-transform duration-200 hover:-translate-y-1 hover:shadow-lg;
+  }
+}
